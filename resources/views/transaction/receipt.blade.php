@@ -9,8 +9,8 @@
             font-size: 12px;
             margin: 0;
             padding: 15px;
-            max-width: 80mm;
-            margin: 0 auto;
+            width: 100%;
+            box-sizing: border-box;
         }
 
         .header {
@@ -77,8 +77,8 @@
     <button onclick="window.print()" class="btn-print">Print Receipt</button>
 
     <div class="header">
-        <div class="store-name">LARAVEL POS</div>
-        <div>Jl. Example Street No. 123</div>
+        <div class="store-name">POS Sovereign</div>
+        <!-- <div>Jl. Example Street No. 123</div> -->
         <div>Tel: 0812-3456-7890</div>
     </div>
 
