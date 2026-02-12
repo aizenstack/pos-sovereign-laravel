@@ -1,0 +1,27 @@
+{
+    "version": 2,
+    "framework": null,
+    "functions": {
+        "api/index.php": {
+            "runtime": "vercel-php@0.7.2"
+        }
+    },
+    "routes": [
+        {
+            "src": "/(build|assets|favicons|favicon.ico|manifest.webmanifest|robots.txt)/(.*)",
+            "dest": "/public/$1/$2"
+        },
+        {
+            "src": "/(.*)",
+            "dest": "/api/index.php"
+        }
+    ],
+    "env": {
+        "APP_ENV": "production",
+        "APP_DEBUG": "false",
+        "APP_URL": "https://${VERCEL_URL}",
+        "APP_CONFIG_CACHE": "true",
+        "APP_EVENTS_CACHE": "true",
+        "APP_ROUTER_CACHE": "true"
+    }
+}
