@@ -112,13 +112,6 @@ Buka browser dan akses: `http://localhost:8000`
 
 ---
 
-## ☁️ Deployment ke Vercel
-
-Proyek ini sudah dikonfigurasi untuk Vercel (`vercel.json` & `api/index.php`).
-Saat mendploy ke Vercel, pastikan Anda menambahkan **Environment Variables** dari file konfigurasi produksi (hubungkan ke TiDB Cloud).
-
----
-
 ## 🔐 Akun Default
 
 Gunakan akun berikut untuk login pertama kali:
